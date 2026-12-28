@@ -1,3 +1,9 @@
+Run using 
+cmake -S . -B build-xrax
+cmake --build build-xrax
+.\build-xrax\Debug\XraxCore.exe
+in terminal
+
 UnOrdered maps 
 
 - pockets of data that belong together.
@@ -27,3 +33,6 @@ member function of that same class by its name.
     savetoFile() - writes contesnts of the database to disk
     loadFromFile() - Restores saved data from disk into memory
 
+System Design
+
+we don't 

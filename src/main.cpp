@@ -1,17 +1,22 @@
 #include "Database.h"
 #include "CommandHandler.h"
+#include "Server.h"
 #include <cctype>
 using namespace std;
 #include <iostream>
 
 int main()
 {
-    string command;
     Database database;
-    CommandHandler commandhandler(database);
      database.loadFromFile();
-    cout << "Weclome to Xrax!" << endl;
+    CommandHandler commandhandler(database);
+    Server server(commandhandler);
+    server.start();
+    string command;
+   
     
+    cout << "Weclome to Xrax!" << endl;
+
     while (true)
     {
 
@@ -30,7 +35,7 @@ int main()
         {
             cout << "Goodbye!" << endl;
             database.saveToFile();
-            
+
             break;
         }
     }

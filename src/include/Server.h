@@ -1,13 +1,14 @@
+#include "CommandHandler.h"
 using namespace std;
 
+class Server
+{
 
-class Server{
-    
 private:
+    CommandHandler &commandhandler;
 
 public:
-Server();
+    Server(CommandHandler &);
 
-void start();
-
+    void start();
 };

@@ -1,0 +1,29 @@
+# Xrax Core — System Design Notes
+
+This is a project I'm using to build my coding and 
+software engineering skills.
+
+We started with a basic `CommandHandler` class that 
+handles the SET, GET, and DELETE commands.
+
+As the project grows, we don't want to rewrite that 
+existing functionality every time we introduce something new. 
+We also want the code to remain easy to test.
+
+Right now, the database logic and TCP networking classes are 
+separated using a standard layered architecture. 
+This keeps the code organized, easy to read, and 
+easier to update when necessary.
+
+This is a long-term project that I plan to open source 
+and make available for others to use and contribute to.
+
+As Xrax grows, I'm going to explore ideas from 
+Clean Architecture and Hexagonal Architecture to improve how 
+the different parts of the system interact without making the project 
+unnecessarily complicated.
+
+- Client Connection was made to separate incoming connections from 
+the user rexicinvf and sending data for clients
+
+-12/26/2026
