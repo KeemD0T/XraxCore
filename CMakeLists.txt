@@ -9,6 +9,7 @@ add_executable(XraxCore
     src/main.cpp
     src/database.cpp
     src/CommandHandler.cpp
+    src/ClientConnection.cpp
     src/Server.cpp
 )
 
