@@ -17,3 +17,10 @@ build-*/
 # Runtime database files
 database.txt
 database.wal
+
+# Compiled executables
+*.exe
+
+# Build directories
+build/
+build-*/
