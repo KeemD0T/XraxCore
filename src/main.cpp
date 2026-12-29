@@ -1,4 +1,4 @@
-#include "Database.h"
+#include "database.h"
 #include "CommandHandler.h"
 #include "Server.h"
 #include <cctype>
