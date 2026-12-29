@@ -2,7 +2,7 @@
 #ifndef COMMANDHANDLER_H
 #define COMMANDHANDLER_H
 
-#include "Database.h"
+#include "database.h"
 #include <string>
 
 class CommandHandler
