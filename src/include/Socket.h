@@ -14,7 +14,6 @@ using NativeSocket = SOCKET;
 #include <sys/socket.h>
 using NativeSocket = int;
 #endif
-#endif
 
 class Socket
 {
@@ -25,27 +24,31 @@ private:
     NativeSocket socket;
 
 public:
+    // Provides access to the native socket handle without transferring ownership.
+    NativeSocket get() const noexcept;
+
     Socket(NativeSocket newSocket);
-    //deconstructor that runs when the socket object is destroyed 
+    // deconstructor that runs when the socket object is destroyed
     ~Socket();
 
     // allow ownership to transfer beetween objects
     // && creates a R value reference
     // this allows us to transfer ownership of resources instead of copying them
-    //nonexcept - the operation won't throw an exeception
+    // nonexcept - the operation won't throw an exeception
     Socket(Socket &&other) noexcept;
 
-    //used when trasnfering owernship into a socket object that 
-    //already exist
+    // used when trasnfering owernship into a socket object that
+    // already exist
     //
     Socket &operator=(Socket &&other) noexcept;
 
     // copy prevention
     // we don't want two objects thinking they own the same socket
-    //assingn from another object without modifiying the source
+    // assingn from another object without modifiying the source
     Socket(const Socket &other) = delete;
 
-    //trasfers ownershup into existing object
+    // trasfers ownershup into existing object
     Socket &operator=(const Socket &other) = delete;
 };
 
+#endif // SOCKET_H

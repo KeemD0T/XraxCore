@@ -66,3 +66,8 @@ sockets
         - less secure
         - faster 
 listening socket will create a new socket  
+
+
+C++ Network Programing pt2 - nicholas Day
+
+send funciton sends data on a connected socket

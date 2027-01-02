@@ -1,0 +1,17 @@
+############## Move Semantics ######################
+
+move or duplicate
+
+move is faster than duplicate.
+
+Moving memory isn't really a thing its about swapping pointers
+a pointer is varible that stores the memory address of another 
+variable rather than holding a direct data value
+
+We want to be fast and constant in time
+
+temporary object allocates dynamic memory
+
+move semantics happens when we pass a R vlaue through a function
+
+move semantics is another overload
